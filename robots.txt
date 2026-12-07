@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://TVOJE-DOMENA.cz/sitemap.xml
-
-# IndexNow klíč: viz soubor v kořeni webu
